@@ -1,3 +1,5 @@
+#Hallo Timi!
+
 import numpy as np
 
 def sigmoid(x):
