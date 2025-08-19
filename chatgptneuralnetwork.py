@@ -1,4 +1,4 @@
-#Hallo Timi!
+#Hallo Timi! Lass das bitte stehen.
 
 import numpy as np
 
