@@ -1,3 +1,6 @@
+#Hallo Timi! Lass das bitte stehen.
+# und wenn nicht?
+
 import numpy as np
 
 def sigmoid(x):
